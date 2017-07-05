@@ -15,3 +15,30 @@
 |ExtJs 4.0|Released in 2011. It had the complete revised structure which followed by MVC architecture and a speedy application.|
 |ExtJs 5.0|Released in 2014. The major change in this release was to change the MVC architecture to MVVM architecture. It includes the ability to build desktop apps on touch-enabled devices, two-way data binding, responsive layouts and many more features.|
 |ExtJs 6.0|Merges the Ext JS (for desktop application) and sencha touch (for mobile application) framework.|
+
+### Naming convention
+* class name: start with uppercase followed by camel case - StudentClass
+* method name: start with lowercase followed by camel case - doSomething
+* variable name: start with lower case followed by camel case
+* constant name: upper case: COUNT
+* property name: start with lower case followed by camel case
+
+### First program
+```
+Ext.onReady(function() {
+  Ext.create('Ext.Panel', {
+    renderTo: 'helloWorldPanel',
+    height: 200,
+    width: 600,
+    title: 'Hello world',
+    html: 'First Ext JS Hello World Program'
+  });
+});
+
+<div id="helloWorldPanel"></div>
+```
+
+### Ext.define - Used to define a class
+```
+
+```
