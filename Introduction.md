@@ -23,6 +23,28 @@
 * constant name: upper case: COUNT
 * property name: start with lower case followed by camel case
 
+### Project Structure
+JavaScript
+--App Folder
+----Controller
+------Contoller.js
+----Model
+------Model.js
+----Store
+------Store.js
+----View
+------View.js
+----Utils
+------Utils.js
+----app.js
+
+* app.js - Entry point
+* controller.js - control of the application, all of the listener, it has the path defined for store, view, model, require, mixins.
+* view.js - contains the interface part of the application which shows up to the user. Ext JS uses various UI rich views which can be extended and customized here according to the requirement
+* store.js - contains the data locally cached which is to be rendered on view with the help of model objects. Store fetches the data using proxies which has the path defined for services to fetch the backend data.
+* model.js - It contains the objects which binds the store data to view. It has mapping of backend data objects to the view dataIndex. The data is fetched with the help of store.
+* not included in MVC architecture but a best practice to use to make the code clean, less complex more readable. We can write methods in this file and call them in controller or view renderer where ever required. It is helpful for code reusability purpose as well.
+
 ### First program
 ```
 Ext.onReady(function() {
@@ -37,6 +59,8 @@ Ext.onReady(function() {
 
 <div id="helloWorldPanel"></div>
 ```
+* 
+
 
 ### Ext.define - Used to define a class
 ```
